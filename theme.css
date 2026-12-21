@@ -86,9 +86,6 @@
   --switch-checked-thumb: #ffffff;
   --switch-border-color: rgb(0 0 0 / 0.2);
   --checkbox-color: var(--mav-select);
-  --tooltip: #f7f7f7;
-  --tooltip-foreground: #000000;
-  --tooltip-shadow: 0 0 0 1px rgb(0 0 0 / 0.2), 0 2px 6px rgb(0 0 0 / 0.22);
   --button-primary: #8cc0f5;
   --button-primary-foreground: #000000;
 
@@ -147,8 +144,20 @@
   --success: #3d9a2f;
   --warning: #e5a01a;
   --info: #2f78db;
+  --chart-1: #2a68cf;
+  --chart-2: #4f8ce2;
+  --chart-3: #76abf0;
+  --chart-4: #9fc6f7;
+  --chart-5: #c9dffb;
+  --find-match: #fff066;
+  --find-match-active: #ffbe3b;
+  --find-match-foreground: #141414;
   --scrollbar-thumb: rgb(0 0 0 / 0.3);
   --scrollbar-thumb-hover: rgb(0 0 0 / 0.5);
+
+  --tooltip: #f7f7f7;
+  --tooltip-foreground: #000000;
+  --tooltip-shadow: 0 0 0 1px rgb(0 0 0 / 0.2), 0 2px 6px rgb(0 0 0 / 0.22);
 
   --surface-shadow: 0 1px 1px rgb(0 0 0 / 0.07);
   --page-border-color: #b5b5b5;
@@ -190,6 +199,9 @@
   --priority-medium: #e5a01a;
   --priority-low: #2f78db;
   --priority-none: #8e8e93;
+  --pr-open: #3d9a2f;
+  --pr-merged: #8f4cc9;
+  --pr-closed: #c9342a;
 
   --list-marker-color: #4f5967;
   --blockquote-border-color: #6f9ce0;
@@ -198,6 +210,7 @@
   --table-border-color: #d5d5d5;
   --table-header-background: #f2f2f2;
   --table-header-color: #141414;
+  --table-row-hover-background: #eef2f7;
   --highlight-background: #fff2a8;
 
   /* Xcode 5 "Default". */
@@ -221,35 +234,35 @@
 }
 
 .theme-dark {
-  --app-shell: #1e1f22;
-  --page-canvas: #28292c;
-  --surface: #2f3033;
+  --app-shell: #1c1d20;
+  --page-canvas: #252629;
+  --surface: #2d2e32;
   --surface-foreground: #ececec;
-  --surface-raised: #323337;
-  --surface-hover: #37393d;
-  --surface-selected: #2f4161;
+  --surface-raised: #35373c;
+  --surface-hover: #3c3e44;
+  --surface-selected: #2c4166;
   --surface-selected-foreground: #ffffff;
-  --surface-border: #46484d;
+  --surface-border: #484a50;
   --foreground: #ececec;
   --card-foreground: #ececec;
   --popover-foreground: #ececec;
   --primary: #ececec;
-  --primary-foreground: #1e1f22;
-  --secondary: #3a3b3f;
+  --primary-foreground: #1c1d20;
+  --secondary: #3a3c42;
   --secondary-foreground: #ececec;
-  --muted: #333438;
-  --muted-foreground: #a9afb8;
-  --faint-foreground: #8c929a;
-  --accent: #37393d;
+  --muted: #323439;
+  --muted-foreground: #b3b9c3;
+  --faint-foreground: #949aa4;
+  --accent: #3c3e44;
   --accent-foreground: #ececec;
-  --border: rgb(255 255 255 / 0.08);
+  --border: rgb(255 255 255 / 0.09);
   --input: rgb(255 255 255 / 0.22);
   --ring: #4aa3ff;
-  --sidebar: #2a2d32;
+  --sidebar: #282b31;
   --sidebar-foreground: #ececec;
   --sidebar-primary: #6ea8f7;
   --sidebar-primary-foreground: #000000;
-  --sidebar-accent: #3a3c41;
+  --sidebar-accent: #3c3f46;
   --sidebar-accent-foreground: #ffffff;
   --sidebar-border: rgb(255 255 255 / 0.1);
   --sidebar-ring: #4aa3ff;
@@ -260,39 +273,52 @@
   --success: #62c554;
   --warning: #f4b63a;
   --info: #5a9cf0;
+  --chart-1: #6ea8f7;
+  --chart-2: #5692e5;
+  --chart-3: #417bc9;
+  --chart-4: #3163a8;
+  --chart-5: #264d84;
+  --find-match: #e6d24c;
+  --find-match-active: #f5a623;
+  --find-match-foreground: #141414;
   --scrollbar-thumb: rgb(255 255 255 / 0.25);
   --scrollbar-thumb-hover: rgb(255 255 255 / 0.42);
+
+  /* Dark mode follows Mavericks HUD panels rather than bright light tooltips. */
+  --tooltip: #232428;
+  --tooltip-foreground: #f2f2f4;
+  --tooltip-shadow: 0 0 0 1px rgb(255 255 255 / 0.16), 0 6px 18px rgb(0 0 0 / 0.5);
 
   --surface-shadow: 0 1px 2px rgb(0 0 0 / 0.35);
   --page-border-color: rgb(0 0 0 / 0.6);
   --page-shadow: 0 0 0 1px rgb(255 255 255 / 0.05), 0 2px 6px rgb(0 0 0 / 0.4);
-  --menu-shadow: 0 0 0 1px rgb(255 255 255 / 0.12), 0 8px 24px rgb(0 0 0 / 0.55);
-  --floating-shadow: 0 0 0 1px rgb(255 255 255 / 0.1), 0 22px 70px 4px rgb(0 0 0 / 0.7);
+  --menu-shadow: 0 0 0 1px rgb(255 255 255 / 0.13), 0 8px 24px rgb(0 0 0 / 0.58);
+  --floating-shadow: 0 0 0 1px rgb(255 255 255 / 0.11), 0 22px 70px 4px rgb(0 0 0 / 0.72);
   --floating-border-color: rgb(255 255 255 / 0.14);
 
-  --rail-item-color: #a9afb8;
-  --rail-item-hover-background: #2a2b2f;
-  --rail-item-active-background: #393b40;
+  --rail-item-color: #b3b9c3;
+  --rail-item-hover-background: #2b2d32;
+  --rail-item-active-background: #3a3d44;
   --rail-item-active-color: #ffffff;
   --nav-item-color: #ececec;
-  --nav-item-hover-background: rgb(255 255 255 / 0.05);
+  --nav-item-hover-background: rgb(255 255 255 / 0.06);
   --nav-item-hover-color: #ffffff;
-  --display-chip-pressed-background: #2f4161;
+  --display-chip-pressed-background: #2c4166;
   --display-chip-pressed-color: #ffffff;
-  --switch-unchecked-background: #4a4c51;
-  --switch-unchecked-thumb: #d8d8d8;
+  --switch-unchecked-background: #4c4f56;
+  --switch-unchecked-thumb: #dedede;
 
-  --issue-row-hover-background: #2f3134;
-  --issue-row-selected-background: #2f4161;
-  --issue-row-identifier-color: #a9afb8;
-  --issue-group-header-background: #303135;
-  --issue-group-header-hover-background: #37393d;
-  --board-column-background: #2c2d31;
-  --board-card-background: #333438;
-  --board-card-border-color: #46484d;
+  --issue-row-hover-background: #2e3035;
+  --issue-row-selected-background: #2c4166;
+  --issue-row-identifier-color: #b3b9c3;
+  --issue-group-header-background: #2e3035;
+  --issue-group-header-hover-background: #37393f;
+  --board-column-background: #292b2f;
+  --board-card-background: #303237;
+  --board-card-border-color: #484a50;
 
   --status-backlog: #98989d;
-  --status-todo: #a9afb8;
+  --status-todo: #b3b9c3;
   --status-in-progress: #f4b63a;
   --status-in-review: #62c554;
   --status-done: #5a9cf0;
@@ -303,14 +329,18 @@
   --priority-medium: #f4b63a;
   --priority-low: #5a9cf0;
   --priority-none: #98989d;
+  --pr-open: #62c554;
+  --pr-merged: #c17fe0;
+  --pr-closed: #ff6b60;
 
-  --list-marker-color: #a9afb8;
+  --list-marker-color: #b3b9c3;
   --blockquote-border-color: #5a8fdc;
   --blockquote-color: #a9c6f2;
   --hr-color: rgb(255 255 255 / 0.12);
   --table-border-color: rgb(255 255 255 / 0.12);
-  --table-header-background: #333438;
+  --table-header-background: #323439;
   --table-header-color: #ececec;
+  --table-row-hover-background: rgb(255 255 255 / 0.05);
   --highlight-background: rgb(255 214 10 / 0.28);
 
   /* Xcode 5 "Midnight". */
@@ -393,17 +423,27 @@
   --display-chip-pressed-background: #d6dce3;
   --blockquote-border-color: #8796a8;
   --blockquote-color: #3c4757;
+  --chart-1: #5a6c80;
+  --chart-2: #728497;
+  --chart-3: #8c9cae;
+  --chart-4: #aab7c6;
+  --chart-5: #cdd6e0;
 }
 
 .theme-dark[data-theme-option-appearance="graphite"] {
   --brand: #a7b6c7;
   --sidebar-primary: #a7b6c7;
-  --sidebar: #2c2d30;
-  --surface-selected: #3b4048;
-  --issue-row-selected-background: #3b4048;
-  --display-chip-pressed-background: #3b4048;
+  --sidebar: #2b2d31;
+  --surface-selected: #383e48;
+  --issue-row-selected-background: #383e48;
+  --display-chip-pressed-background: #383e48;
   --blockquote-border-color: #7f8b98;
   --blockquote-color: #c4ccd5;
+  --chart-1: #a7b6c7;
+  --chart-2: #8a99ab;
+  --chart-3: #6f7d8f;
+  --chart-4: #566374;
+  --chart-5: #404b59;
 }
 
 /* The source list: a blue-grey sidebar, bold white selection. */
@@ -421,6 +461,10 @@
   text-shadow: 0 1px 0 rgb(0 0 0 / 0.18);
 }
 
+:root:not(.is-focused) [data-mc="nav-item"][data-active="true"] {
+  background-color: #738090;
+}
+
 /* Native checkboxes and the app's checkbox take the selection colour, not black. */
 :root input[type="checkbox"] {
   accent-color: var(--mav-select);
@@ -432,14 +476,43 @@
   color: #ffffff;
 }
 
-/* Full-width menu highlights, as in every Mac menu. */
-:root :is([data-slot="dropdown-menu-content"], [data-slot="select-content"]) {
+/* Full-width menu highlights across dropdown, context and select menus. */
+:root :is(
+  [data-slot="dropdown-menu-content"],
+  [data-slot="dropdown-menu-sub-content"],
+  [data-slot="context-menu-content"],
+  [data-slot="context-menu-sub-content"],
+  [data-slot="select-content"]
+) {
   padding-inline: 0;
   padding-block: 4px;
 }
 
-:root :is([data-slot="dropdown-menu-item"], [data-slot="select-item"]):focus {
+:root :is(
+  [data-slot="dropdown-menu-item"]:not([data-variant="destructive"]),
+  [data-slot="dropdown-menu-checkbox-item"],
+  [data-slot="dropdown-menu-radio-item"],
+  [data-slot="context-menu-item"]:not([data-variant="destructive"]),
+  [data-slot="context-menu-checkbox-item"],
+  [data-slot="context-menu-radio-item"],
+  [data-slot="select-item"]
+):focus,
+:root :is(
+  [data-slot="dropdown-menu-sub-trigger"],
+  [data-slot="context-menu-sub-trigger"]
+):is(:focus, [data-popup-open], [data-open]) {
+  --muted-foreground: rgb(255 255 255 / 0.85);
+  --faint-foreground: rgb(255 255 255 / 0.8);
   text-shadow: 0 1px 1px rgb(0 0 0 / 0.2);
+}
+
+/* Destructive menu items highlight in Mavericks red with white ink instead of
+   colliding red text on the blue Aqua selection bar. */
+:root :is([data-slot="dropdown-menu-item"], [data-slot="context-menu-item"])[data-variant="destructive"]:focus {
+  --muted-foreground: rgb(255 255 255 / 0.88);
+  background-color: #c9342a;
+  color: #ffffff;
+  text-shadow: 0 1px 0 rgb(0 0 0 / 0.22);
 }
 
 /* Square text fields with a soft inner top shadow. */
@@ -447,9 +520,47 @@
   box-shadow: inset 0 1px 1px rgb(0 0 0 / 0.1);
 }
 
-/* Tooltips: small, square, off-white with a black label, in both modes. */
+/* Tooltips: small, square, off-white in light mode and HUD charcoal in dark.
+   Light tooltips sit inside a `.dark` popup scope, so secondary ink resets to
+   light-mode muted text. */
 :root [data-slot="tooltip-content"] {
   font-size: var(--text-caption);
+}
+
+.theme-light [data-slot="tooltip-content"] {
+  --muted-foreground: #4f5967;
+  --faint-foreground: #6b737d;
+}
+
+/* Keycaps inside tooltips and primary Aqua buttons stay readable in both
+   glossy and flat modes. */
+.theme-light [data-slot="tooltip-content"] [data-slot="kbd"] {
+  border-color: #b4b4b4;
+  background-color: #ebebeb;
+  color: #222222;
+  box-shadow: 0 1px 0 0 #a8a8a8;
+}
+
+.theme-dark [data-slot="tooltip-content"] [data-slot="kbd"] {
+  border-color: rgb(255 255 255 / 0.2);
+  background-color: #34363c;
+  color: #f2f2f4;
+  box-shadow: 0 1px 0 0 rgb(0 0 0 / 0.55);
+}
+
+:root [data-slot="button"][data-variant="default"] [data-slot="kbd"] {
+  border-color: rgb(0 0 0 / 0.22);
+  background-color: rgb(0 0 0 / 0.11);
+  background-image: none;
+  color: var(--button-primary-foreground);
+  box-shadow: none;
+}
+
+/* Compact keycaps inside the command palette footer keep labels from clipping
+   under Lucida Grande's wider character metrics. */
+:root [data-mc="command-palette"] [data-slot="kbd"] {
+  padding-inline: 0.34em;
+  min-width: 1.7em;
 }
 
 /* Label chips get a little candy gloss and an edge. */
@@ -493,7 +604,7 @@
 }
 
 /* Finder list view: alternating rows, and ticked rows in the solid selection colour. */
-:root[data-theme-option-stripes] [data-mc="issue-row"][data-parity="odd"]:not(:hover, [data-peeked], [data-selected="true"], [data-popup-open]) {
+:root[data-theme-option-stripes] [data-mc="issue-row"][data-parity="odd"]:not(:hover, [data-peeked], [data-selected="true"], [data-popup-open], [data-cursor]) {
   background-color: var(--mav-stripe);
 }
 
@@ -505,15 +616,22 @@
   --muted-foreground: rgb(255 255 255 / 0.85);
   --faint-foreground: rgb(255 255 255 / 0.8);
   --muted: rgb(255 255 255 / 0.25);
+  --brand: #ffffff;
   --issue-row-identifier-color: rgb(255 255 255 / 0.85);
   --priority-urgent: #ffffff;
   --priority-high: #ffffff;
   --priority-medium: #ffffff;
   --priority-low: #ffffff;
+  --status-in-progress: #ffffff;
+  --status-in-review: #ffffff;
+  --status-blocked: #ffffff;
   --status-done: #ffffff;
   --status-todo: #ffffff;
   --status-backlog: rgb(255 255 255 / 0.85);
   --status-cancelled: rgb(255 255 255 / 0.85);
+  --pr-open: #ffffff;
+  --pr-merged: #ffffff;
+  --pr-closed: #ffffff;
   background-color: var(--mav-select);
   color: #ffffff;
   text-shadow: 0 1px 0 rgb(0 0 0 / 0.18);
@@ -527,6 +645,15 @@
 
 :root [data-mc="issue-row"][data-selected="true"] input[type="checkbox"] {
   accent-color: #ffffff;
+}
+
+/* Invert checked checkboxes on selected rows so they stand out cleanly against
+   the Aqua blue selection fill. */
+:root [data-mc="issue-row"][data-selected="true"] [data-slot="checkbox"]:is([data-checked], [data-indeterminate]) {
+  border-color: rgb(255 255 255 / 0.9);
+  background-color: #ffffff;
+  background-image: none;
+  color: var(--mav-select);
 }
 
 /* Finder tags: a coloured dot in front of the name instead of a filled chip. */
@@ -607,9 +734,19 @@
 :root [data-mc="inbox-item"][data-selected="true"] {
   --foreground: #ffffff;
   --muted-foreground: rgb(255 255 255 / 0.85);
+  --faint-foreground: rgb(255 255 255 / 0.8);
   --muted: rgb(255 255 255 / 0.25);
+  --brand: #ffffff;
+  --status-in-progress: #ffffff;
+  --status-in-review: #ffffff;
+  --status-blocked: #ffffff;
+  --status-done: #ffffff;
+  --status-todo: #ffffff;
+  --status-backlog: rgb(255 255 255 / 0.85);
+  --status-cancelled: rgb(255 255 255 / 0.85);
   background-color: var(--mav-select);
   color: #ffffff;
+  text-shadow: 0 1px 0 rgb(0 0 0 / 0.18);
 }
 
 :root[data-theme-option-glossy] [data-mc="inbox-item"][data-selected="true"] {
@@ -619,6 +756,41 @@
 
 :root [data-mc="inbox-item"][data-selected="true"] [data-mc="unread-dot"] {
   background: #ffffff;
+}
+
+/* Segmented controls (Tabs and Settings SegmentedToggle): base flat Aqua
+   selection stays intact even when Aqua gradients are toggled off. */
+:root [data-slot="tabs-list"]:not([data-variant="line"]) > [data-slot="tabs-indicator"],
+:root [data-slot="segmented-toggle-indicator"] {
+  background-color: var(--mav-select);
+}
+
+:root [data-slot="tabs-list"]:not([data-variant="line"]) [data-slot="tabs-trigger"][data-active],
+:root :has(> [data-slot="segmented-toggle-indicator"]) {
+  color: #ffffff;
+  text-shadow: 0 1px 1px rgb(0 0 0 / 0.25);
+}
+
+/* Desktop Finder-style tabs: lift the active tab cleanly off the brushed-metal
+   tab bar so it never blends into the chrome. */
+.theme-light [data-mc="tab"][data-active="true"] {
+  --sidebar-accent: #ffffff;
+  color: #141414;
+  filter: drop-shadow(0 0 0.5px rgb(0 0 0 / 0.35)) drop-shadow(0 1px 1px rgb(0 0 0 / 0.08));
+}
+
+.theme-light [data-mc="tab"][data-active="false"] {
+  --sidebar-accent: rgb(255 255 255 / 0.55);
+}
+
+.theme-dark [data-mc="tab"][data-active="true"] {
+  --sidebar-accent: #3d4048;
+  color: #ffffff;
+  filter: drop-shadow(0 0 0.5px rgb(255 255 255 / 0.22)) drop-shadow(0 1px 2px rgb(0 0 0 / 0.45));
+}
+
+.theme-dark [data-mc="tab"][data-active="false"] {
+  --sidebar-accent: rgb(255 255 255 / 0.09);
 }
 
 /* Sheets: dialogs drop from under the toolbar instead of floating mid-window.
@@ -654,11 +826,18 @@
   box-shadow: inset 0 -1px 0 rgb(0 0 0 / 0.6);
 }
 
-/* The page header is the window's unified toolbar. */
+/* The page header is the unified toolbar on web; on Desktop, the window
+   toolbar and tab bar already carry the heavy metal chrome, so the page header
+   steps down to a lighter Mavericks sub-toolbar bar to avoid double stacking. */
 .theme-light[data-theme-option-glossy] [data-mc="page-header"] {
   border-bottom-color: transparent;
-  background-image: linear-gradient(#ebebeb, #d5d5d5);
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.7), inset 0 -1px 0 #a9a9a9;
+  background-image: linear-gradient(#f0f0f0, #dfdfdf);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.72), inset 0 -1px 0 #b8b8b8;
+}
+
+.theme-light.is-desktop[data-theme-option-glossy] [data-mc="page-header"] {
+  background-image: linear-gradient(#f8f8f8, #ededed);
+  box-shadow: inset 0 1px 0 #ffffff, inset 0 -1px 0 #cccccc;
 }
 
 .theme-light[data-theme-option-glossy]:not(.is-focused) [data-mc="page-header"] {
@@ -668,8 +847,13 @@
 
 .theme-dark[data-theme-option-glossy] [data-mc="page-header"] {
   border-bottom-color: transparent;
-  background-image: linear-gradient(#36373b, #2b2c30);
+  background-image: linear-gradient(#34363b, #2a2c31);
   box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.06), inset 0 -1px 0 rgb(0 0 0 / 0.6);
+}
+
+.theme-dark.is-desktop[data-theme-option-glossy] [data-mc="page-header"] {
+  background-image: linear-gradient(#2e3035, #27292d);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.04), inset 0 -1px 0 rgb(0 0 0 / 0.5);
 }
 
 /* Rail: the current space looks like a pressed toolbar button. */
@@ -685,9 +869,26 @@
 
 /* Source list and menu selection. */
 :root[data-theme-option-glossy] [data-mc="nav-item"][data-active="true"],
-:root[data-theme-option-glossy] :is([data-slot="dropdown-menu-item"], [data-slot="select-item"]):focus {
+:root[data-theme-option-glossy] :is(
+  [data-slot="dropdown-menu-item"]:not([data-variant="destructive"]),
+  [data-slot="dropdown-menu-checkbox-item"],
+  [data-slot="dropdown-menu-radio-item"],
+  [data-slot="context-menu-item"]:not([data-variant="destructive"]),
+  [data-slot="context-menu-checkbox-item"],
+  [data-slot="context-menu-radio-item"],
+  [data-slot="select-item"]
+):focus,
+:root[data-theme-option-glossy] :is(
+  [data-slot="dropdown-menu-sub-trigger"],
+  [data-slot="context-menu-sub-trigger"]
+):is(:focus, [data-popup-open], [data-open]) {
   background-image: linear-gradient(var(--mav-select-top), var(--mav-select-bottom));
   box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), inset 0 -1px 0 var(--mav-select-edge);
+}
+
+:root[data-theme-option-glossy] :is([data-slot="dropdown-menu-item"], [data-slot="context-menu-item"])[data-variant="destructive"]:focus {
+  background-image: linear-gradient(#e04f46, #bf2c22);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.2), inset 0 -1px 0 #a32219;
 }
 
 :root[data-theme-option-glossy]:not(.is-focused) [data-mc="nav-item"][data-active="true"] {
@@ -708,7 +909,8 @@
   text-shadow: 0 -1px 0 rgb(0 0 0 / 0.5);
 }
 
-/* Push buttons. The default button is the light Aqua blue with a black label. */
+/* Push buttons and pop-up select triggers. The default button is the light Aqua
+   blue with a black label. */
 :root[data-theme-option-glossy] [data-slot="button"][data-variant="default"] {
   border-color: var(--button-primary-border);
   background-image: linear-gradient(var(--mav-default-top), var(--mav-default-mid) 50%, var(--mav-default-bottom));
@@ -719,45 +921,47 @@
   background-image: linear-gradient(var(--mav-default-bottom), var(--mav-default-mid));
 }
 
-.theme-light[data-theme-option-glossy] [data-slot="button"]:is([data-variant="outline"], [data-variant="secondary"]) {
+.theme-light[data-theme-option-glossy] :is([data-slot="button"]:is([data-variant="outline"], [data-variant="secondary"]), [data-slot="select-trigger"]) {
   border-color: #b3b3b3 #b3b3b3 #9a9a9a;
   background-image: linear-gradient(#ffffff, #f0f0f0);
   box-shadow: 0 1px 1px rgb(0 0 0 / 0.08);
 }
 
-/* A push button stays pressed in while its menu or popover is open. */
-.theme-light[data-theme-option-glossy] [data-slot="button"]:is([data-variant="outline"], [data-variant="secondary"]):is(:active, [aria-expanded="true"]) {
+/* A push button or pop-up button stays pressed in while its menu is open. */
+.theme-light[data-theme-option-glossy] :is([data-slot="button"]:is([data-variant="outline"], [data-variant="secondary"]), [data-slot="select-trigger"]):is(:active, [aria-expanded="true"], [data-popup-open]) {
   background-image: linear-gradient(#d9d9d9, #e9e9e9);
   box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.15);
 }
 
-.theme-dark[data-theme-option-glossy] [data-slot="button"]:is([data-variant="outline"], [data-variant="secondary"]) {
+.theme-dark[data-theme-option-glossy] :is([data-slot="button"]:is([data-variant="outline"], [data-variant="secondary"]), [data-slot="select-trigger"]) {
   border-color: rgb(255 255 255 / 0.16) rgb(255 255 255 / 0.16) rgb(0 0 0 / 0.5);
   background-image: linear-gradient(rgb(255 255 255 / 0.12), rgb(255 255 255 / 0.03));
   box-shadow: 0 1px 1px rgb(0 0 0 / 0.35);
 }
 
-.theme-dark[data-theme-option-glossy] [data-slot="button"]:is([data-variant="outline"], [data-variant="secondary"]):is(:active, [aria-expanded="true"]) {
+.theme-dark[data-theme-option-glossy] :is([data-slot="button"]:is([data-variant="outline"], [data-variant="secondary"]), [data-slot="select-trigger"]):is(:active, [aria-expanded="true"], [data-popup-open]) {
   background-image: linear-gradient(rgb(0 0 0 / 0.25), rgb(0 0 0 / 0.08));
   box-shadow: inset 0 1px 2px rgb(0 0 0 / 0.5);
 }
 
-/* Segmented control: grey track, the active segment in the selection colour.
-   The colour sits on the sliding indicator, so it travels with the selection. */
-.theme-light[data-theme-option-glossy] [data-slot="tabs-list"]:not([data-variant="line"]) {
+/* Segmented controls (Tabs and Settings SegmentedToggle): glossy track and
+   Aqua gradient sliding indicator in both light and dark modes. */
+.theme-light[data-theme-option-glossy] [data-slot="tabs-list"]:not([data-variant="line"]),
+.theme-light[data-theme-option-glossy] :has(> button > [data-slot="segmented-toggle-indicator"]) {
   border: 1px solid #b3b3b3;
   background-image: linear-gradient(#ffffff, #ececec);
 }
 
-:root[data-theme-option-glossy] [data-slot="tabs-list"]:not([data-variant="line"]) > [data-slot="tabs-indicator"] {
-  background-color: var(--mav-select);
-  background-image: linear-gradient(var(--mav-select-top), var(--mav-select-bottom));
-  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), inset 0 -1px 0 var(--mav-select-edge);
+.theme-dark[data-theme-option-glossy] [data-slot="tabs-list"]:not([data-variant="line"]),
+.theme-dark[data-theme-option-glossy] :has(> button > [data-slot="segmented-toggle-indicator"]) {
+  border: 1px solid rgb(255 255 255 / 0.14);
+  background-image: linear-gradient(#383a40, #2c2e33);
 }
 
-:root[data-theme-option-glossy] [data-slot="tabs-list"]:not([data-variant="line"]) [data-slot="tabs-trigger"][data-active] {
-  color: #ffffff;
-  text-shadow: 0 1px 1px rgb(0 0 0 / 0.25);
+:root[data-theme-option-glossy] [data-slot="tabs-list"]:not([data-variant="line"]) > [data-slot="tabs-indicator"],
+:root[data-theme-option-glossy] [data-slot="segmented-toggle-indicator"] {
+  background-image: linear-gradient(var(--mav-select-top), var(--mav-select-bottom));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.18), inset 0 -1px 0 var(--mav-select-edge);
 }
 
 /* Switches and checkboxes keep a hint of gloss. */
@@ -766,35 +970,65 @@
   background-image: linear-gradient(var(--mav-select-top), var(--mav-select-bottom));
 }
 
+:root[data-theme-option-glossy] [data-mc="issue-row"][data-selected="true"] [data-slot="checkbox"]:is([data-checked], [data-indeterminate]) {
+  background-image: none;
+}
+
 :root[data-theme-option-glossy]:not([data-theme-option-tags]) [data-mc="label-chip"] {
   background-image: linear-gradient(rgb(255 255 255 / 0.22), rgb(255 255 255 / 0) 60%);
 }
 
-/* Keycaps: the white, slightly domed keys of the Mavericks-era keyboard. */
-.theme-light[data-theme-option-glossy] [data-slot="kbd"],
-:root[data-theme-option-glossy] [data-slot="tooltip-content"] [data-slot="kbd"] {
+/* Keycaps: white domed keys in light mode, charcoal keys in dark mode.
+   Primary buttons keep their own translucent ink-tinted badge above. */
+.theme-light[data-theme-option-glossy] [data-slot="kbd"]:not([data-slot="button"][data-variant="default"] *) {
   border-radius: 4px;
+  border-color: #b4b4b4;
   background-color: #f4f4f4;
   background-image: linear-gradient(#ffffff, #e9e9e9);
-  box-shadow: 0 0 0 1px #b4b4b4, 0 1px 0 1px #9c9c9c;
+  box-shadow: 0 1px 0 0 #9c9c9c;
   color: #333333;
 }
 
-.theme-dark[data-theme-option-glossy] [data-slot="kbd"]:not([data-slot="tooltip-content"] *) {
+.theme-dark[data-theme-option-glossy] [data-slot="kbd"]:not([data-slot="button"][data-variant="default"] *) {
   border-radius: 4px;
-  background-image: linear-gradient(#4a4b50, #3a3b3f);
-  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.6), 0 1px 0 1px rgb(0 0 0 / 0.6);
-  color: #dddddd;
+  border-color: rgb(255 255 255 / 0.16);
+  background-color: #3a3c42;
+  background-image: linear-gradient(#4a4c53, #37393f);
+  box-shadow: 0 1px 0 0 rgb(0 0 0 / 0.6);
+  color: #e4e6eb;
 }
 
-/* Menus, selects and popovers are slightly translucent, as since Leopard. */
-.theme-light[data-theme-option-glossy] :is([data-slot="dropdown-menu-content"], [data-slot="select-content"], [data-slot="popover-content"]) {
+.theme-dark[data-theme-option-glossy] [data-slot="tooltip-content"] [data-slot="kbd"] {
+  border-color: rgb(255 255 255 / 0.2);
+  background-image: linear-gradient(#42444b, #313339);
+  box-shadow: 0 1px 0 0 rgb(0 0 0 / 0.55);
+  color: #f2f2f4;
+}
+
+/* Menus, selects, popovers and hover cards are slightly translucent, as since Leopard. */
+.theme-light[data-theme-option-glossy] :is(
+  [data-slot="dropdown-menu-content"],
+  [data-slot="dropdown-menu-sub-content"],
+  [data-slot="context-menu-content"],
+  [data-slot="context-menu-sub-content"],
+  [data-slot="select-content"],
+  [data-slot="popover-content"],
+  [data-slot="hover-card-content"]
+) {
   background-color: rgb(255 255 255 / 0.95);
   backdrop-filter: blur(16px) saturate(1.4);
 }
 
-.theme-dark[data-theme-option-glossy] :is([data-slot="dropdown-menu-content"], [data-slot="select-content"], [data-slot="popover-content"]) {
-  background-color: rgb(40 41 44 / 0.95);
+.theme-dark[data-theme-option-glossy] :is(
+  [data-slot="dropdown-menu-content"],
+  [data-slot="dropdown-menu-sub-content"],
+  [data-slot="context-menu-content"],
+  [data-slot="context-menu-sub-content"],
+  [data-slot="select-content"],
+  [data-slot="popover-content"],
+  [data-slot="hover-card-content"]
+) {
+  background-color: rgb(53 55 60 / 0.94);
   backdrop-filter: blur(16px) saturate(1.4);
 }
 
@@ -811,7 +1045,15 @@
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  :root :is([data-slot="dropdown-menu-content"], [data-slot="select-content"], [data-slot="popover-content"]) {
+  :root :is(
+    [data-slot="dropdown-menu-content"],
+    [data-slot="dropdown-menu-sub-content"],
+    [data-slot="context-menu-content"],
+    [data-slot="context-menu-sub-content"],
+    [data-slot="select-content"],
+    [data-slot="popover-content"],
+    [data-slot="hover-card-content"]
+  ) {
     backdrop-filter: none;
   }
 }
